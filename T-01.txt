@@ -6,4 +6,4 @@ So that [I can create accounts, log in securely, and access their personalised d
 
 Acceptance Criteria:
 1. [Register and Login]
-2. [Enter Parcel Details]
+2. [Enter Parcel Details]Status: Verified
