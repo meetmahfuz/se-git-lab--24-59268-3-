@@ -1,0 +1,9 @@
+Serial: T-01
+User Story:
+As a [Sender],
+I want to [Create an account and log in.],
+So that [I can create accounts, log in securely, and access their personalised dashboard.].
+
+Acceptance Criteria:
+1. [Register and Login]
+2. [Enter Parcel Details]Status: Verified
