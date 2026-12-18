@@ -1,0 +1,9 @@
+Serial: T-01
+User Story:
+As a [Sender],
+I want to [Book a new parcel.],
+So that [I can book and submit new parcel delivery requests.].
+
+Acceptance Criteria:
+1. [Select Pickup Location]
+2. [Select Payment Methodes]
