@@ -1,0 +1,12 @@
+
+User Story:
+As a Delivery Agent,
+I want to update the delivery status of a parcel,
+So that customers can track their parcel's current condition.
+
+Acceptance Criteria:
+1. Delivery Agent can select an assigned parcel.
+2. Delivery Agent can change status to Picked Up.
+3. Delivery Agent can change status to In Transit.
+4. Delivery Agent can mark a parcel as Delivered.
+EOF
