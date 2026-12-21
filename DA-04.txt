@@ -1,0 +1,15 @@
+Serial: DA-04
+
+Title: Report Failed Deliveries
+
+User Story:
+As a Delivery Agent,
+I want to report a parcel when I cannot complete a delivery,
+So that the branch manager can take necessary action.
+
+Acceptance Criteria:
+1. The Delivery Agent can select an assigned parcel for which delivery failed.
+2. The Delivery Agent can submit a failed-delivery report.
+3. The report includes the parcel identifier and failure reason.
+4. The submitted report is visible to the branch manager.
+5. The parcel is not marked as Delivered after a failed-delivery report.
