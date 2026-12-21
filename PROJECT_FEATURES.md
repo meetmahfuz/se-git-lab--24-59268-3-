@@ -14,3 +14,10 @@ T-02 Feature: Select Pickup Location, Real-Time Tracking ETC
 - Delivery Agents can report unsuccessful delivery attempts.
 - Reports include the parcel identifier and failure reason.
 - The branch manager can review failed-delivery reports and take action.
+
+## T-05: View Activity Logs
+
+- Admins can view system activity logs from the Admin dashboard.
+- Each entry shows the actor, action, affected record or module, and timestamp.
+- Admins can filter logs by date, user, and action type.
+- Activity log entries are read-only to preserve audit history.

@@ -1,6 +1,6 @@
-\- Added T-01: User Login feature
+- Added T-01: User Login feature
 
-\- Added T-02: User Login feature
+- Added T-02: User Login feature
 
 
 ### Added
@@ -8,3 +8,6 @@
 
 ### Added
 - DA-04: Report failed deliveries.
+
+### Added
+- T-05: View activity logs for administrative monitoring.
