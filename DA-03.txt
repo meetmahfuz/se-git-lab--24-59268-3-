@@ -1,0 +1,15 @@
+Serial: DA-03
+
+Title: View Sender and Receiver Addresses
+
+User Story:
+As a Delivery Agent,
+I want to view the sender's and receiver's addresses of an assigned parcel,
+So that I can collect and deliver parcels correctly.
+
+Acceptance Criteria:
+1. The Delivery Agent can open the details of an assigned parcel.
+2. The sender's pickup address is displayed.
+3. The receiver's delivery address is displayed.
+4. Both addresses are clearly identified.
+5. The Delivery Agent can access the address information before pickup and delivery.
