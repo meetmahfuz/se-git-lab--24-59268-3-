@@ -11,3 +11,6 @@
 
 ### Added
 - T-05: View activity logs for administrative monitoring.
+
+### Added
+- T-06: Manage courier branches.

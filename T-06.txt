@@ -1,0 +1,17 @@
+Serial: T-06
+
+Title: Manage Branches
+
+User Story:
+As an Admin,
+I want to create, view, update, and deactivate courier branches,
+So that I can manage the courier service's branch network and keep branch information up to date.
+
+Acceptance Criteria:
+1. The Admin can open the Manage Branches section from the Admin dashboard.
+2. The Admin can create a branch by entering its branch name, unique branch code, address, and contact information.
+3. The system prevents creating another branch with an existing branch code.
+4. The Admin can view the list of branches and search for a branch by name or branch code.
+5. The Admin can update the details of an existing branch.
+6. The Admin can deactivate a branch that is no longer operating, while preserving its historical parcel and delivery records.
+7. The branch list clearly shows whether each branch is active or inactive.

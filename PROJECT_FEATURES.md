@@ -21,3 +21,11 @@ T-02 Feature: Select Pickup Location, Real-Time Tracking ETC
 - Each entry shows the actor, action, affected record or module, and timestamp.
 - Admins can filter logs by date, user, and action type.
 - Activity log entries are read-only to preserve audit history.
+
+## T-06: Manage Branches
+
+- Admins can create courier branches with unique branch codes and contact details.
+- Admins can view and search the branch list by name or branch code.
+- Admins can update existing branch information.
+- Admins can deactivate branches while preserving historical parcel and delivery records.
+- Branch status is clearly shown as active or inactive.
