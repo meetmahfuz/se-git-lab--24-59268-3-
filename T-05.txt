@@ -1,0 +1,15 @@
+Serial: T-05
+
+Title: View Activity Logs
+
+User Story:
+As an Admin,
+I want to view system activity logs,
+So that I can monitor important actions performed by users and track administrative activities.
+
+Acceptance Criteria:
+1. The Admin can open the Activity Logs section from the Admin dashboard.
+2. Each log entry displays the user or actor, action performed, affected record or module, and date and time.
+3. Log entries are displayed in chronological order, with the newest entries first.
+4. The Admin can filter activity logs by date, user, and action type.
+5. Activity log entries are read-only and cannot be edited or deleted by the Admin.
